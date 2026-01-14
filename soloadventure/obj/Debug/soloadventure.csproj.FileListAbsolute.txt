@@ -1,0 +1,8 @@
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\obj\Debug\soloadventure.csproj.AssemblyReference.cache
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\obj\Debug\soloadventure.csproj.CoreCompileInputs.cache
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\bin\Debug\soloadventure.exe.config
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\bin\Debug\soloadventure.exe
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\bin\Debug\soloadventure.pdb
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\obj\Debug\soloadventure.exe
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\obj\Debug\soloadventure.pdb
+C:\Users\marcus.lindmark\source\repos\soloadventure\soloadventure\obj\Debug\soloadventure.exe.config
